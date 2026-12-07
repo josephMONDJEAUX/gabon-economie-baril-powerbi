@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🇬🇦 Gabon : une économie au rythme du baril
+# Gabon : une économie au rythme du baril
 
 **Analyse des exportations, de la production pétrolière et des recettes de l'État entre 2019 et 2024 avec Power BI.**
 
