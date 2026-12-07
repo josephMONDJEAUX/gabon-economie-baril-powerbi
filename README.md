@@ -114,6 +114,6 @@ Les montants sont exprimés en milliards de FCFA et le prix du baril en dollars 
 
 **Joseph Mondjeaux** · Data Analyst
 
-[LinkedIn](https://www.linkedin.com/in/joseph-mondjeaux) · mondjeaux@gmail.com
+[LinkedIn](https://www.linkedin.com/in/joseph-mondjeaux) · wenseslasmondjeaux@gmail.com
 
 </div>
