@@ -1,0 +1,15 @@
+{
+  "name": "Gabon Data - Joseph Mondjeaux",
+  "dataColors": ["#257DE0", "#F47230", "#00B894", "#F2A600", "#6A4CE2", "#EC4647", "#B8B8B8"],
+  "background": "#FFFFFF",
+  "foreground": "#191919",
+  "tableAccent": "#257DE0",
+  "good": "#008A17",
+  "neutral": "#F2A600",
+  "bad": "#EC4647",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#191919" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#666666" },
+    "callout": { "fontFace": "Segoe UI Light", "fontSize": 32, "color": "#191919" }
+  }
+}
